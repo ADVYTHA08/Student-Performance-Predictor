@@ -117,7 +117,7 @@ The dataset does not represent actual student records. Therefore, predictions an
 
 The application is deployed using Streamlit Community Cloud.
 
-**Live Demo:** https://student-performance-predictor-advytha.streamlit.app/
+**Live Demo:** https://student-performance-predictor-advytha1.streamlit.app/
 
 ## 🔮 Future Improvements
 
